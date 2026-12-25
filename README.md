@@ -43,12 +43,12 @@ ${\color{#FFB3D0}\text{meg/amia 7teen, femme lesbian, autistic, 28/04 }}$
 </div>
 
 <div align="center">
-<img src="https://64.media.tumblr.com/252dd494e5b2ed5ced70cba8f1948fe7/bffbd2ab6e02ef27-a2/s2048x3072/a8e4b9d8457ac2f5ac5d864cbd48354d661bf7de.pnj" width="250">
+<img src="https://64.mebasic dni criteria, homophobia, transphobia, racists, proshippers, loli/shotacons, rcta/dcta, anit-therians/furries etc/bffbd2ab6e02ef27-a2/s2048x3072/a8e4b9d8457ac2f5ac5d864cbd48354d661bf7de.pnj" width="250">
 </div>
 
 <div align="center">
-<details> <summary>$${\color{#FFB3D0}DNI\space list\space : }$$</summary>
-$${\color{#FFB3D0} C*lou }$$
+<details> <summary>${\color{#FFB3D0}\text{dni : }}$</summary>
+${\color{#FFB3D0}\text{basic dni criteria, homophobia, transphobia, racists, proshippers, loli/shotacons, rcta/dcta, anit-therians/furries, cylou/hailou, kaeluc}}$
 
 </details> </div>
 
